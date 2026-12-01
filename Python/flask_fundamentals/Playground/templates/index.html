@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Playground</title>
+    <style>
+        h1{
+            text-align: center;
+            padding: 30px;
+        }
+        .container{
+            margin:0 auto;
+            height: 300px;
+            width: 930px;
+            display:grid;
+            grid-template-rows: 1fr 1fr 1fr;
+            grid-template-columns: 3fr 3fr 3fr;
+            gap: 10px 10px;
+        }
+        .box {
+            background-color: {{color}};
+            border: 3px black solid;
+        }
+    </style>
+</head>
+<body>
+    <h1>Welcome!</h1>
+    <div class="container">
+        {% for i in range(x) %}
+            <div class="box"></div>
+        {% endfor %}
+    </div>
+</body>
+</html>
