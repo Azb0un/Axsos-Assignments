@@ -1,0 +1,55 @@
+@font-face {
+    font-family: "ComicRelief";
+    src: url(fonts/ComicRelief-Regular.ttf);
+}
+* {
+    margin: 0px;
+    padding: 0px;
+    border: 0px;
+    font-family: "ComicRelief";
+}
+
+body {
+    background-color: #00000036;
+    min-height: 100vh;
+    max-width: 100vw;
+}
+form {
+    margin: 0 auto;
+    width: 600px;
+    padding: 20px;
+    border: 6px black groove;
+    background-color: #ffee00;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+input, select, textarea {
+    border: 1px solid black;
+}
+textarea {
+    resize: none;
+    vertical-align: top;
+}
+.result {
+    margin: 0 auto;
+    width: 800px;
+    height: 400px;
+    padding: 20px;
+    border: 6px black groove;
+    background-color: #ffee00;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+h1 {
+    text-align: center;
+    font-size: 50px;
+    text-decoration: underline;
+}
+p {
+    font-size: 30px;
+    margin: 10px 20px;
+}

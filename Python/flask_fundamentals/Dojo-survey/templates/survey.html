@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='style.css') }}">
+    <title>Dojo survey</title>
+</head>
+<body>
+    <form action="/result" method="post">
+        <label for="fullname">Your Name:</label>
+        <input type="text" name="fullname" id="fullname">
+        
+        <br><br>
+
+        <label for="location">Dojo location</label>
+        <select name="location" id="location">
+            <option value="bethlehem">Bethlehem</option>
+            <option value="ramallah">Ramallah</option>
+            <option value="nablus">Nablus</option>
+        </select>
+
+        <br><br>
+
+        <label for="language">Favorite Language</label>
+        <select name="language" id="language">
+            <option value="python">Python</option>
+            <option value="javascript">JavaScript</option>
+            <option value="java">Java</option>
+            <option value="c#">C#</option>
+        </select>
+
+        <br><br>
+
+        <label for="comment" id="comment-label">Comment (optional)</label>
+        <textarea name="comment" id="comment" cols="40" rows="5"></textarea>
+
+        <br><br>
+        <input type="submit" value="Submit">
+    </form>
+</body>
+</html>
