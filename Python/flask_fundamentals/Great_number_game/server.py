@@ -14,10 +14,11 @@ def home():
 
 @app.route('/guess', methods=['POST'])
 def guess():
+
     gnumber = int(request.form['guess_number'])
     
     secret = session['number']
-
+    print(secret)
     if gnumber > secret:
         return render_template("index.html", message="Too High!", color="red")
     elif gnumber < secret:
