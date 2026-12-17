@@ -11,10 +11,8 @@ def home():
         session['number'] = random.randint(1, 100)
     return render_template("index.html")
 
-
 @app.route('/guess', methods=['POST'])
 def guess():
-
     gnumber = int(request.form['guess_number'])
     
     secret = session['number']
